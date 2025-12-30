@@ -1,0 +1,21 @@
+spring:
+  application:
+    name: keycloak
+  security:
+    oauth2:
+      resourceserver:
+        jwt:
+          issuer-uri: http://localhost:8080/realms/androshield
+
+keycloak:
+  realm: androshield
+  endpoint: http://localhost:8080
+  application:
+    client-id: androshield-app-client
+    client-secret: ${CLIENT_SECRET}
+
+server:
+  port: 8081
+logging:
+  level:
+    org.springframework.security: DEBUG
